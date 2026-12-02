@@ -1,0 +1,7 @@
+megs: 32
+romimage: file="C:\Program Files\Bochs-2.8\BIOS-bochs-latest"
+vgaromimage: file="C:\Program Files\Bochs-2.8\VGABIOS-lgpl-latest"
+floppya: 1_44=boot.img, status=inserted
+boot: floppy
+log: bochsout.txt
+mouse: enabled=0
